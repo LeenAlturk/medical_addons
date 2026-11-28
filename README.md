@@ -1,6 +1,6 @@
 # Medical Clinic Management System
 
-An Odoo 18 custom module for managing clinic operations, patients, appointments, consultations, diagnoses, prescriptions, medical reports, and invoicing.
+An Odoo 19 custom module for managing clinic operations, patients, appointments, consultations, diagnoses, prescriptions, medical reports, and invoicing.
 
 ## Overview
 
