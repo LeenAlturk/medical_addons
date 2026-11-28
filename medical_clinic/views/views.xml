@@ -16,36 +16,33 @@
         </xpath>
 
         <xpath expr="//field[@name='vat']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
 
 
         <xpath expr="//field[@name='function']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
 
 
         <xpath expr="//field[@name='website']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
 
 
-        <xpath expr="//field[@name='title']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
-        </xpath>
 
 
         <xpath expr="//page[@name='sales_purchases']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
 
         <xpath expr="//field[@name='company_type']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
 
 
         <xpath expr="//field[@name='parent_id']" position="attributes">
-            <attribute name="invisible">[('is_patient','=',True)]</attribute>
+            <attribute name="invisible">is_patient</attribute>
         </xpath>
         <xpath expr="//notebook" position="inside">
 

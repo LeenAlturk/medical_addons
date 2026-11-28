@@ -32,14 +32,14 @@ class Doctor( models.Model):
         compute="_compute_show_clinic_info"
     )
 
-    @api.depends("groups_id")
+    @api.depends("group_ids")
     def _compute_show_clinic_info(self):
         doctor_group = self.env.ref("medical_clinic.group_doctor")
         for user in self:
-            user.show_clinic_info = doctor_group in user.groups_id
+            user.show_clinic_info = doctor_group in user.all_group_ids
 
-    @api.onchange("groups_id")
-    def _onchange_groups_id(self):
+    @api.onchange("group_ids")
+    def _onchange_group_ids(self):
         doctor_group = self.env.ref("medical_clinic.group_doctor")
-        self.show_clinic_info = doctor_group in self.groups_id
+        self.show_clinic_info = doctor_group in self.all_group_ids
 
