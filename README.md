@@ -39,7 +39,7 @@ Patient
 
 ## Technical Stack
 
-- Odoo 18
+- Odoo 19
 - Python
 - XML
 - PostgreSQL
