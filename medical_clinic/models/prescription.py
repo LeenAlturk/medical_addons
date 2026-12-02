@@ -49,6 +49,10 @@ class Prescription(models.Model):
         'the.appointments',
         string='Appointment'
     )
+    next_appointment_id = fields.Many2one(
+    'next.appointments',
+    string="Next Appointment"
+)
     @api.constrains('dosage')
     def _check_dosage(self):
         for rec in self:

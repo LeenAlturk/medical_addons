@@ -61,7 +61,7 @@
                     </page>
 
                     <page string="Prescription">
-    <field name="Prescription_ids">
+    <field name="prescription_ids">
         <list editable="bottom">
             <field name="medicine_id"/>
             <field name="dosage"/>

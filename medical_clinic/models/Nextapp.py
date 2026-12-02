@@ -16,6 +16,11 @@ class NexAppointments(models.Model):
         default=lambda self: _('New')
     )
 
+    prescription_ids = fields.One2many(
+        'the.prescription',
+        'next_appointment_id',
+        string="Prescriptions"
+    )
     patient_id = fields.Many2one(
         'res.partner',
         string='Patient',
@@ -73,7 +78,6 @@ class NexAppointments(models.Model):
     ], string='Status', required=True, readonly=True, copy=False,
         tracking=True, default='draft')
 
-    Prescription_ids = fields.One2many('the.prescription',inverse_name='appointment_id')
     chronic_count = fields.Integer(
         string="Chronic Diseases",
         compute="_compute_chronic_count"
